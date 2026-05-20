@@ -1,6 +1,6 @@
 # Entanglement boosting
 
-- Open-source code for _Entanglement boosting: low-volume logical Bell pair preparation for large-scale fault-tolerant quantum computation_.
+- Open-source code for _Entanglement boosting: low-volume logical Bell pair preparation for large-scale fault-tolerant quantum computation_, [arXiv:2511.10729](https://arxiv.org/abs/2511.10729).
 
 <img width="2458" height="1129" alt="Screenshot 2025-11-16 at 03 41 04" src="https://github.com/user-attachments/assets/c32e1f24-f4d1-4ecf-87a0-ed034a905478" />
 
@@ -68,7 +68,7 @@ Entanglement boosting protocol prepares a high-fidelity logical Bell pair from n
 ### Example
 
 ```sh
-python src/entanglement_distillation.py --num-shots 10000 --error-probability 0.001 --bell-error-probability 0.01 --surface-distance 9 --bell-distance 3  --parallelism 4 --show-progress
+python src/entanglement_boosting.py --num-shots 10000 --error-probability 0.001 --bell-error-probability 0.01 --surface-distance 9 --bell-distance 3  --parallelism 4 --show-progress
 ```
 
 This will run 10,000 shots of the entanglement boosting simulation with surface code distance ($d_s$) of 5, Bell distance ($d_\mathrm{Bell}$) of 3, Bell pair error probability 0.01 and local gate error probability 0.001, using 4 parallel processes and with a progress display.
