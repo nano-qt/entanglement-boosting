@@ -1,6 +1,6 @@
 # Entanglement boosting
 
-- Open-source code for _Entanglement boosting: low-volume logical Bell pair preparation for large-scale fault-tolerant quantum computation_, [arXiv:2511.10729](https://arxiv.org/abs/2511.10729).
+- Open-source code for _Entanglement boosting: low-volume logical Bell pair preparation for large-scale fault-tolerant quantum computation_, [PRX Quantum 7, 033014 (2026)](https://doi.org/10.1103/tz8f-6xwk).
 
 <img width="2458" height="1129" alt="Screenshot 2025-11-16 at 03 41 04" src="https://github.com/user-attachments/assets/c32e1f24-f4d1-4ecf-87a0-ed034a905478" />
 
